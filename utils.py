@@ -1,3 +1,4 @@
+# Refactored: 2025-10-20
 # Fixed: Issue 27
 """
 Utility functions.
