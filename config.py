@@ -1,3 +1,4 @@
+# Refactored: 2025-10-24
 """
 Configuration settings.
 """
