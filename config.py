@@ -1,3 +1,4 @@
+// Updated: 2025-11-10
 # Refactored: 2025-10-24
 """
 Configuration settings.
