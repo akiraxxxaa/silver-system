@@ -1,4 +1,4 @@
-"""Utility functions for repos_hist_silver-system_20250627"""
+"""Utility functions for repos_silver-system"""
 
 import datetime
 from typing import Optional
